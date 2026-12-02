@@ -8,10 +8,10 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2JEwLthNxLAVMyEY
 SUMMARY:2026 Fight to Win 331
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20261204T220000Z
 DESCRIPTION:https://www.flograppling.com/events/2JEwLthNxLAVMyEY\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:Embassy Suites by Hilton Atlanta Airport\, Atlanta\, GA
 DURATION:PT3H
 BEGIN:VALARM
@@ -23,10 +23,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2CM58cJ2PpEQo3De
 SUMMARY:2026 Rolls Gracie
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20261205T120000Z
 DESCRIPTION:https://www.flograppling.com/events/2CM58cJ2PpEQo3De\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:Hotel ibis Rio de Janeiro Parque Olímpico\, RJ
 DURATION:PT3H
 BEGIN:VALARM
@@ -38,10 +38,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2HbyFWyQicHYv75v
 SUMMARY:2026 ADCC Latin America Championship
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20261205T120000Z
 DESCRIPTION:https://www.flograppling.com/events/2HbyFWyQicHYv75v\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:Santiago\, Santiago Metropolitan Region
 DURATION:PT3H
 BEGIN:VALARM
@@ -53,10 +53,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/25lNavTzJ6KFsCUR
 SUMMARY:2026 ADCC Louisville Open
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20261205T130000Z
 DESCRIPTION:https://www.flograppling.com/events/25lNavTzJ6KFsCUR\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:221 S 4th St\, Louisville\, KY
 DURATION:PT3H
 BEGIN:VALARM
@@ -68,10 +68,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2DTZcf8f3TXvdpRi
 SUMMARY:2026 PBJJF Baltimore Fall International Open
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20261205T140000Z
 DESCRIPTION:https://www.flograppling.com/events/2DTZcf8f3TXvdpRi\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:North Laurel Community Center\, Laurel\, MD
 DURATION:PT3H
 BEGIN:VALARM
@@ -83,10 +83,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2AAckItaV9uvUnVw
 SUMMARY:2026 World IBJJF Jiu-Jitsu No-Gi Championship
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20261210T173000Z
 DESCRIPTION:https://www.flograppling.com/events/2AAckItaV9uvUnVw\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:Las Vegas Convention Center\, Las Vegas\, NV
 DURATION:PT3H
 BEGIN:VALARM
@@ -98,10 +98,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2PXr1YTiwJILruJK
 SUMMARY:2026 IBJJF Kids INTL Las Vegas
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20261211T173000Z
 DESCRIPTION:https://www.flograppling.com/events/2PXr1YTiwJILruJK\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:Gold Lot\, Las Vegas\, NV
 DURATION:PT3H
 BEGIN:VALARM
@@ -113,10 +113,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2qYEjxTUScDP8Bcd
 SUMMARY:2026 ADCC Macae Open
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20261212T120000Z
 DESCRIPTION:https://www.flograppling.com/events/2qYEjxTUScDP8Bcd\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:Rua Turmalina\, RJ
 DURATION:PT3H
 BEGIN:VALARM
@@ -128,10 +128,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2cf1NbOhXwngC2vo
 SUMMARY:2026 ADCC Niagara Open
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20261212T130000Z
 DESCRIPTION:https://www.flograppling.com/events/2cf1NbOhXwngC2vo\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:Niagara Falls Convention Center\, Niagara Falls\, NY
 DURATION:PT3H
 BEGIN:VALARM
@@ -143,10 +143,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2FUPfA0C89FjhB4S
 SUMMARY:2026 UIJJ ROMA BJJ CHALLENGE
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20261213T035600Z
 DESCRIPTION:https://www.flograppling.com/events/2FUPfA0C89FjhB4S\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:Via Fiume Giallo\, 47\, Roma\, Lazio
 DURATION:PT3H
 BEGIN:VALARM
@@ -158,10 +158,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/24MzvaJqITUFlN0X
 SUMMARY:2027 European Jiu-Jitsu IBJJF Championship
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20270113T093000Z
 DESCRIPTION:https://www.flograppling.com/events/24MzvaJqITUFlN0X\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:Sports complex Multiusos de Odivelas\, Odivelas\, Lisboa
 DURATION:PT3H
 BEGIN:VALARM
@@ -173,10 +173,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2og6lPy3CE0NRFPT
 SUMMARY:2027 IBJJF No-GI Absolute Grand Prix
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20270225T095600Z
 DESCRIPTION:https://www.flograppling.com/events/2og6lPy3CE0NRFPT\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:TBA
 DURATION:PT3H
 BEGIN:VALARM
@@ -188,10 +188,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/21BXeEbjbMfRRaKq
 SUMMARY:2027 Pan Jiu Jitsu IBJJF Championship
-DTSTAMP:20261201T152513Z
+DTSTAMP:20261202T134631Z
 DTSTART:20270316T085600Z
 DESCRIPTION:https://www.flograppling.com/events/21BXeEbjbMfRRaKq\n\nAccurat
-	e as of Dec 1\, 10:25 AM EST
+	e as of Dec 2\, 8:46 AM EST
 LOCATION:TBA
 DURATION:PT3H
 BEGIN:VALARM
