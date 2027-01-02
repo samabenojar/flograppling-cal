@@ -8,11 +8,11 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2t95bwe1MyP1aP3A
 SUMMARY:2027 Fight to Win 332
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270110T020000Z
 DESCRIPTION:https://www.flograppling.com/events/2t95bwe1MyP1aP3A\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
-LOCATION:Four Seasons Resort O'ahu at Ko Olina\, Kapolei\, HI
+	e as of Jan 2\, 12:33 AM EST
+LOCATION:92-1001 Olani St\, Kapolei\, HI
 DURATION:PT3H
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -23,10 +23,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/24MzvaJqITUFlN0X
 SUMMARY:2027 European Jiu-Jitsu IBJJF Championship
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270113T093000Z
 DESCRIPTION:https://www.flograppling.com/events/24MzvaJqITUFlN0X\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Sports complex Multiusos de Odivelas\, Odivelas\, Lisboa
 DURATION:PT3H
 BEGIN:VALARM
@@ -38,10 +38,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2Fhebcyiakl3MyiV
 SUMMARY:2027 MCJJ 11 San Diego
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270115T095600Z
 DESCRIPTION:https://www.flograppling.com/events/2Fhebcyiakl3MyiV\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:TBA
 DURATION:PT3H
 BEGIN:VALARM
@@ -53,10 +53,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2NUa2syJ9K4PejZV
 SUMMARY:2027 LFA 249 Gennrich vs Smith
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270115T224500Z
 DESCRIPTION:https://www.flograppling.com/events/2NUa2syJ9K4PejZV\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Mystic Showroom at Mystic Lake Casino Hotel\, Prior Lake\, MN
 DURATION:PT3H
 BEGIN:VALARM
@@ -68,10 +68,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2X2TKMmm0UwQNl7x
 SUMMARY:2027 Polaris 41
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270206T143000Z
 DESCRIPTION:https://www.flograppling.com/events/2X2TKMmm0UwQNl7x\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Lime Avenue\, Wales
 DURATION:PT3H
 BEGIN:VALARM
@@ -83,10 +83,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/27jKFlOUjVdNwaKT
 SUMMARY:2027 Fight to Win 335
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270206T210000Z
 DESCRIPTION:https://www.flograppling.com/events/27jKFlOUjVdNwaKT\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:The Four Ambassadors\, Miami\, FL
 DURATION:PT3H
 BEGIN:VALARM
@@ -98,10 +98,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2PzbpuMlZquUZXkB
 SUMMARY:2027 PBJJF Dallas Winter International Open
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270207T150000Z
 DESCRIPTION:https://www.flograppling.com/events/2PzbpuMlZquUZXkB\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Timberview High School\, Arlington\, TX
 DURATION:PT3H
 BEGIN:VALARM
@@ -113,10 +113,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2qqTVtUM8u4sRxLG
 SUMMARY:2027 PBJJF Virginia Winter International Open
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270213T140000Z
 DESCRIPTION:https://www.flograppling.com/events/2qqTVtUM8u4sRxLG\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:24/7 Basketball\, Chantilly\, VA
 DURATION:PT3H
 BEGIN:VALARM
@@ -128,10 +128,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2b782j2GPooVGy3V
 SUMMARY:2027 Fight to Win 336
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270219T220000Z
 DESCRIPTION:https://www.flograppling.com/events/2b782j2GPooVGy3V\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:DoubleTree by Hilton Orlando Theme Park Resort\, Orlando\, FL
 DURATION:PT3H
 BEGIN:VALARM
@@ -143,10 +143,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/214RbbBYHRRmTpLr
 SUMMARY:2027 Super Cup Season Opener - Downey
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270220T125600Z
 DESCRIPTION:https://www.flograppling.com/events/214RbbBYHRRmTpLr\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Calvary Chapel Downey\, Downey\, CA
 DURATION:PT3H
 BEGIN:VALARM
@@ -158,10 +158,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2og6lPy3CE0NRFPT
 SUMMARY:2027 IBJJF No-GI Absolute Grand Prix
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270225T095600Z
 DESCRIPTION:https://www.flograppling.com/events/2og6lPy3CE0NRFPT\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:The Hangar at OC Fair & Event Center\, Costa Mesa\, CA
 DURATION:PT3H
 BEGIN:VALARM
@@ -173,10 +173,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/28Fs1AidRmuun8T3
 SUMMARY:2027 UIJJ Pisa BJJ Challenge
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270227T080000Z
 DESCRIPTION:https://www.flograppling.com/events/28Fs1AidRmuun8T3\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Via Atleti Azzurri Pisani\, 15\, Pisa\, Toscana
 DURATION:PT3H
 BEGIN:VALARM
@@ -188,10 +188,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/26FY7jBUpHfl5pem
 SUMMARY:2027 Fight to Win 337
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270227T220000Z
 DESCRIPTION:https://www.flograppling.com/events/26FY7jBUpHfl5pem\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:InterContinental San Antonio Riverwalk by IHG\, San Antonio\, TX
 DURATION:PT3H
 BEGIN:VALARM
@@ -203,10 +203,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2rlJFsR3VU8ovn7Y
 SUMMARY:2027 Fight to Win 338
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270305T230000Z
 DESCRIPTION:https://www.flograppling.com/events/2rlJFsR3VU8ovn7Y\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Gilley's Dallas\, Dallas\, TX
 DURATION:PT3H
 BEGIN:VALARM
@@ -218,10 +218,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2o2KsVmNsx55tuOz
 SUMMARY:2027 Polaris 42
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270306T095600Z
 DESCRIPTION:https://www.flograppling.com/events/2o2KsVmNsx55tuOz\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:TBA
 DURATION:PT3H
 BEGIN:VALARM
@@ -233,10 +233,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2FCS82LtmubLw6eI
 SUMMARY:2027 Fight to Win 339
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270313T220000Z
 DESCRIPTION:https://www.flograppling.com/events/2FCS82LtmubLw6eI\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:DoubleTree by Hilton Hotel Tulsa - Warren Place\, Tulsa\, OK
 DURATION:PT3H
 BEGIN:VALARM
@@ -248,10 +248,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2iAKRGhWajZJmgko
 SUMMARY:2027 UIJJ Napoli BJJ Challenge
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270314T080000Z
 DESCRIPTION:https://www.flograppling.com/events/2iAKRGhWajZJmgko\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Via Argine\, 927\, Napoli\, Campania
 DURATION:PT3H
 BEGIN:VALARM
@@ -263,10 +263,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/21BXeEbjbMfRRaKq
 SUMMARY:2027 Pan Jiu Jitsu IBJJF Championship
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270316T085600Z
 DESCRIPTION:https://www.flograppling.com/events/21BXeEbjbMfRRaKq\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Osceola Heritage Park\, Kissimmee\, FL
 DURATION:PT3H
 BEGIN:VALARM
@@ -278,10 +278,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2AV31wUhSm35EoMx
 SUMMARY:2027 PBJJF Pro Series
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270418T085600Z
 DESCRIPTION:https://www.flograppling.com/events/2AV31wUhSm35EoMx\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Cypress Creek High School\, Orlando\, FL
 DURATION:PT3H
 BEGIN:VALARM
@@ -293,10 +293,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2kXUqknyBYg5Cb3a
 SUMMARY:2027 PBJJF Orlando Spring International Open
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270418T130000Z
 DESCRIPTION:https://www.flograppling.com/events/2kXUqknyBYg5Cb3a\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Cypress Creek High School\, Orlando\, FL
 DURATION:PT3H
 BEGIN:VALARM
@@ -308,10 +308,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/26rE6zcu9aYwPdD3
 SUMMARY:2027 PBJJF Sul-Brasileiro Jiu-Jitsu Championship
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270425T120000Z
 DESCRIPTION:https://www.flograppling.com/events/26rE6zcu9aYwPdD3\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:R. Humberto de Campos\, 550\, SC
 DURATION:PT3H
 BEGIN:VALARM
@@ -323,10 +323,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2tqNnY7eGs1YDFnF
 SUMMARY:2027 PBJJF Raleigh Spring International Open
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270501T130000Z
 DESCRIPTION:https://www.flograppling.com/events/2tqNnY7eGs1YDFnF\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:J.S Dorton Arena\, Raleigh\, NC
 DURATION:PT3H
 BEGIN:VALARM
@@ -338,10 +338,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2ABekbLEcJHfo3fU
 SUMMARY:2027 Polaris 43
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270508T085600Z
 DESCRIPTION:https://www.flograppling.com/events/2ABekbLEcJHfo3fU\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:TBA
 DURATION:PT3H
 BEGIN:VALARM
@@ -353,10 +353,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/27j95SZ6q12OJoKw
 SUMMARY:2027 PBJJF Pittsburgh Spring International Open
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270508T130000Z
 DESCRIPTION:https://www.flograppling.com/events/27j95SZ6q12OJoKw\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:All American Field House\, Monroeville\, PA
 DURATION:PT3H
 BEGIN:VALARM
@@ -368,10 +368,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2CJ7bM5vdRauc9YM
 SUMMARY:2027 PBJJF Atlanta Spring International Open
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270515T130000Z
 DESCRIPTION:https://www.flograppling.com/events/2CJ7bM5vdRauc9YM\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Alexander High School\, Douglasville\, GA
 DURATION:PT3H
 BEGIN:VALARM
@@ -383,10 +383,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2QTgNEbJ2jLGBWiT
 SUMMARY:2027 PBJJF Brasileiro Jiu-Jitsu Championships
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270604T120000Z
 DESCRIPTION:https://www.flograppling.com/events/2QTgNEbJ2jLGBWiT\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Av. Anselmo Alves dos Santos\, 3351\, MG
 DURATION:PT3H
 BEGIN:VALARM
@@ -398,10 +398,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2PNED9kGWrSWLDHH
 SUMMARY:2027 PBJJF Nashville Spring International Open
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270605T140000Z
 DESCRIPTION:https://www.flograppling.com/events/2PNED9kGWrSWLDHH\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:MTSU Campus Rec Center\, Murfreesboro\, TN
 DURATION:PT3H
 BEGIN:VALARM
@@ -413,10 +413,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2VgFBkk2VL9IJPEn
 SUMMARY:2027 Polaris 44
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270626T085600Z
 DESCRIPTION:https://www.flograppling.com/events/2VgFBkk2VL9IJPEn\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:TBA
 DURATION:PT3H
 BEGIN:VALARM
@@ -428,10 +428,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2b56Rr8XTPIsYaLZ
 SUMMARY:2027 Polaris 45
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270710T085600Z
 DESCRIPTION:https://www.flograppling.com/events/2b56Rr8XTPIsYaLZ\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:TBA
 DURATION:PT3H
 BEGIN:VALARM
@@ -443,10 +443,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2kNMuGBMcPk8chba
 SUMMARY:2027 Polaris 46
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20270911T085600Z
 DESCRIPTION:https://www.flograppling.com/events/2kNMuGBMcPk8chba\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:TBA
 DURATION:PT3H
 BEGIN:VALARM
@@ -458,10 +458,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2x5nT2ax39xpXgiy
 SUMMARY:2027 PBJJF Norte Brasileiro Jiu-Jitsu Championships
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20271002T120000Z
 DESCRIPTION:https://www.flograppling.com/events/2x5nT2ax39xpXgiy\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:Rod. Augusto Montenegro\, 524\, PA
 DURATION:PT3H
 BEGIN:VALARM
@@ -474,10 +474,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2DAhm1ON4jR9g5I1
 SUMMARY:2027 Polaris 47
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20271016T085600Z
 DESCRIPTION:https://www.flograppling.com/events/2DAhm1ON4jR9g5I1\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:TBA
 DURATION:PT3H
 BEGIN:VALARM
@@ -489,10 +489,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2BLtcyqRAduRchcB
 SUMMARY:2027 PBJJF World Jiu-Jitsu Championships
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20271023T130000Z
 DESCRIPTION:https://www.flograppling.com/events/2BLtcyqRAduRchcB\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:APGFCU Arena at Harford Community College\, Bel Air\, MD
 DURATION:PT3H
 BEGIN:VALARM
@@ -504,10 +504,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:https://www.flograppling.com/events/2EfN3FM0kppZFr2P
 SUMMARY:2027 Polaris 48
-DTSTAMP:20270101T220419Z
+DTSTAMP:20270102T053352Z
 DTSTART:20271120T095600Z
 DESCRIPTION:https://www.flograppling.com/events/2EfN3FM0kppZFr2P\n\nAccurat
-	e as of Jan 1\, 5:04 PM EST
+	e as of Jan 2\, 12:33 AM EST
 LOCATION:TBA
 DURATION:PT3H
 BEGIN:VALARM
